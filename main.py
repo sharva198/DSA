@@ -49,7 +49,6 @@ def report(lib):
     lib.show_all()
     
 lib = Library()
-
 try:
     bid = input("enter book id:")
     t = input("enter title:")
@@ -58,7 +57,7 @@ try:
     lib.add(b1)
 except Exception as e:
     print("error:", e)
-    
+
 t1 = threading.Thread(target=report, args=(lib,))
 t1.start()
 t1.join()
